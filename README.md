@@ -8,7 +8,7 @@ It uses the expat library.
 
 | Release Version                                       | Release Notes  | AI Documentation
 |-------------------------------------------------------|----------------|---------------
-| ![Mulle kybernetiK tag](https://img.shields.io/github/tag/MulleFoundation/MulleObjCExpatFoundation.svg) [![Build Status](https://github.com/MulleFoundation/MulleObjCExpatFoundation/workflows/CI/badge.svg)](//github.com/MulleFoundation/MulleObjCExpatFoundation/actions) | [RELEASENOTES](RELEASENOTES.md) | [DeepWiki for MulleObjCExpatFoundation](https://deepwiki.com/MulleFoundation/MulleObjCExpatFoundation)
+| ![Mulle kybernetiK tag](https://img.shields.io/github/tag/MulleWeb/MulleObjCExpatFoundation.svg) [![Build Status](https://github.com/MulleWeb/MulleObjCExpatFoundation/workflows/CI/badge.svg)](//github.com/MulleWeb/MulleObjCExpatFoundation/actions) | [RELEASENOTES](RELEASENOTES.md) | [DeepWiki for MulleObjCExpatFoundation](https://deepwiki.com/MulleWeb/MulleObjCExpatFoundation)
 
 
 
@@ -32,7 +32,7 @@ It uses the expat library.
 Use [mulle-sde](//github.com/mulle-sde) to add MulleObjCExpatFoundation to your project:
 
 ``` sh
-mulle-sde add github:MulleFoundation/MulleObjCExpatFoundation
+mulle-sde add github:MulleWeb/MulleObjCExpatFoundation
 ```
 
 ## Install
@@ -53,11 +53,10 @@ Install the requirements:
 | Requirements                                 | Description
 |----------------------------------------------|-----------------------
 | [expat](https://github.com/libexpat/libexpat)             | 
-| [MulleFoundationBase](https://github.com/MulleFoundation/MulleFoundationBase)             | 🧱 MulleFoundationBase amalgamates Foundations projects
 | [MulleBase64](https://github.com/MulleWeb/MulleBase64)             | 💬 Decode and encode NSData with base64
-| [mulle-objc-list](https://github.com/mulle-objc/mulle-objc-list)             | 📒 Lists mulle-objc runtime information contained in executables.
+| [mulle-objc-tools](https://github.com/mulle-objc/mulle-objc-tools)             | 📒 Lists mulle-objc runtime information contained in executables.
 
-Download the latest [tar](https://github.com/MulleFoundation/MulleObjCExpatFoundation/archive/refs/tags/latest.tar.gz) or [zip](https://github.com/MulleFoundation/MulleObjCExpatFoundation/archive/refs/tags/latest.zip) archive and unpack it.
+Download the latest [tar](https://github.com/MulleWeb/MulleObjCExpatFoundation/archive/refs/tags/latest.tar.gz) or [zip](https://github.com/MulleWeb/MulleObjCExpatFoundation/archive/refs/tags/latest.zip) archive and unpack it.
 
 Install **MulleObjCExpatFoundation** into `/usr/local` with [cmake](https://cmake.org):
 
