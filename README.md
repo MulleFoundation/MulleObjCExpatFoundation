@@ -29,7 +29,7 @@ It uses the expat library.
 
 ## Add
 
-Use [mulle-sde](//github.com/mulle-sde) to add MulleObjCExpatFoundation to your project:
+Use [mulle-sde](https://mulle-sde.github.io/) to add MulleObjCExpatFoundation to your project:
 
 ``` sh
 mulle-sde add github:MulleWeb/MulleObjCExpatFoundation
@@ -39,7 +39,7 @@ mulle-sde add github:MulleWeb/MulleObjCExpatFoundation
 
 ### Install with mulle-sde
 
-Use [mulle-sde](//github.com/mulle-sde) to build and install MulleObjCExpatFoundation and all dependencies:
+Use [mulle-sde](https://mulle-sde.github.io/) to build and install MulleObjCExpatFoundation and all dependencies:
 
 ``` sh
 mulle-sde install --prefix /usr/local \
